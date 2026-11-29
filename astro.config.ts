@@ -93,7 +93,7 @@ export default defineConfig({
       [
         rehypeExternalLinks,
         {
-          rel: ["nofollow", "noreferrer"],
+          rel: ["noopener", "noreferrer"],
           target: "_blank",
         },
       ],
