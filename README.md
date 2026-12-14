@@ -39,4 +39,4 @@ npm run check
 
 ## 部署
 
-Netlify 配置在 `netlify.toml`（`npm run build`，发布 `dist/`）。字体与图片带长缓存；页面无外部请求，也没有客户端框架运行时。
+Cloudflare Pages 连接 GitHub 仓库，生产分支为 `main`，构建命令是 `npm run build`，发布目录为 `dist/`。`.nvmrc` 指定 Node.js 22；`public/_headers` 配置字体与图片缓存；`public/_redirects` 负责旧地址跳转。推送到 `main` 后会自动构建部署，域名由 Cloudflare DNS 解析到 Pages。页面无外部请求，也没有客户端框架运行时。
