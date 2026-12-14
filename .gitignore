@@ -1,6 +1,9 @@
 # Node modules
 node_modules/
 
+# Optional illustration generator
+__pycache__/
+
 # Build output
 dist/
 .astro/
